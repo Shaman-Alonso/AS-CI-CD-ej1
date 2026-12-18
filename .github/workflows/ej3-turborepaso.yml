@@ -9,6 +9,9 @@ jobs:
   jobdelguorkflou1:
     runs-on: ubuntu-latest
     steps:
+      - name: Bajar código
+        uses: actions/checkout@v7
+        
       - name: Ejecuta tests
         run: |
           pip install pytest
