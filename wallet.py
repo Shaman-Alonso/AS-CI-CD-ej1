@@ -10,3 +10,6 @@ class Wallet:
 
     def remove_balance(self, val):
         self.balance = self.balance - val
+
+    def mas_money_behibi(self, val=1000):
+        self.balance = self.balance + val
