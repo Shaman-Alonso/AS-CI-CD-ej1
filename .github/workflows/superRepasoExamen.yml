@@ -1,0 +1,27 @@
+name: examen-workflow
+
+on:
+  push:
+    branches:
+      - nueva-caracteristica
+
+jobs:
+  karambola:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descc
+        uses: actions/checkout@v4
+
+      - name: Py
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.13' 
+      - name: Py 2
+        run: |
+          pip install pytest
+          pytest test.py
+      - name: Doc
+        uses: docker/build-push-action@v7
+        with:
+          push: false
