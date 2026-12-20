@@ -1,0 +1,19 @@
+name: Megarepaso1
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  ejercicio1:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v7
+
+      - name: Pythonmanía
+        run: |
+          pip install pytest
+          pytest test.py
